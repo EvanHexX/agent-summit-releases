@@ -1,5 +1,14 @@
 {
   "schema": 1,
   "platform": "win",
-  "version": "0.0.0"
+  "version": "0.7.14",
+  "tag": "win-v0.7.14",
+  "date": "2026-12-14",
+  "notes": "- The message box formats Markdown as you type: headings, bold, italic, inline code, quotes, bullet and numbered lists (shown as dots and numbers, indented) and code blocks.\r\n- Shift+Enter continues a list; typing ``` wraps a code block, and the Down arrow leaves it.\r\n- The message box grows with its lines up to eight, then scrolls; it no longer jumps while you type.\r\n- Back and forward (Alt+←/→, mouse buttons) move between conversations only.\r\n- Updates come from the public releases repository (EvanHexX/agent-summit-releases) on a new install; an install that already uses an update folder keeps it (Settings > Updates).\r\n- 입력 칸이 치는 대로 Markdown 서식을 보여 줍니다: 제목, 굵게, 기울임, 인라인 코드, 인용, 점·번호 목록(점과 번호로, 조금 들여서), 코드 블록.\r\n- Shift+Enter로 목록을 이어 쓰고, ```를 치면 코드 블록이 감싸지며 아래 방향키로 빠져나옵니다.\r\n- 입력 칸은 줄 수만큼 8줄까지 커지고 그 뒤로는 스크롤됩니다. 칠 때 흔들리지 않습니다.\r\n- 뒤로/앞으로(Alt+←/→, 마우스 단추)는 대화끼리만 오갑니다.\r\n- 새 설치는 공개 릴리스 저장소(EvanHexX/agent-summit-releases)에서 업데이트를 받습니다. 업데이트 폴더를 쓰던 설치는 그대로입니다(설정 > 업데이트).",
+  "notesUrl": "https://github.com/EvanHexX/agent-summit-releases/releases/tag/win-v0.7.14",
+  "feed": "https://github.com/EvanHexX/agent-summit-releases/releases/download/win-v0.7.14/",
+  "install": {
+    "url": "https://github.com/EvanHexX/agent-summit-releases/releases/download/win-v0.7.14/AgentSummit-win-Setup.exe",
+    "sha256": "4e97aa118d33fa7cd5a686a1c8e8f6cd39994cc2a98b40798d2d67a864c49145"
+  }
 }
