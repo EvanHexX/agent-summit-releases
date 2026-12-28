@@ -2,5 +2,13 @@
   "schema": 1,
   "platform": "mac",
   "arch": "arm64",
-  "version": "0.0.0"
+  "version": "0.8.0",
+  "tag": "mac-v0.8.0",
+  "date": "2026-12-28",
+  "notes": "- Agent Summit for Mac (Apple silicon, macOS 12 or later): a menu bar app that shows the Claude and Codex conversations on your Mac on one map, links them, and carries messages between them with your approval.\n- Connect your own Macs and PCs: add a device with a one-time code, and links, deliveries, Atlases and teams work across them.\n- One map for all your devices, and you can see which device each conversation runs on.\n- Open a hosted conversation or an app conversation that runs on your other device, start a new hosted conversation there, and answer its approvals from here.\n- Approvals and notifications go to the device you are using.\n- New nodes wait in an inbox until you place them on the map. Find a node with ⌘K, and answer approval cards with ⌥1, ⌥2 and ⌥3.\n- Hosted conversations survive a restart: an answer that finished while Agent Summit was off is read back, and a cut turn can be continued.\n- Mac용 Agent Summit입니다(Apple silicon, macOS 12 이상). 메뉴 막대에서 돌며, Mac의 Claude와 Codex 대화를 지도 하나에 보이고, 서로 잇고, 승인을 받아 글을 전합니다.\n- 내 Mac과 PC를 서로 연결합니다: 한 번 쓰는 코드로 기기를 더하면 링크·전달·Atlas·팀이 기기 사이에서도 돌아갑니다.\n- 내 기기끼리 지도가 하나이고, 대화가 어느 기기에서 도는지 보입니다.\n- 다른 기기에서 도는 호스팅 대화나 앱 대화를 여기서 열고, 그 기기에 새 호스팅 대화를 만들고, 그 승인에 여기서 답합니다.\n- 승인과 알림은 쓰고 있는 기기로 갑니다.\n- 새 노드는 보관함에서 기다렸다가 직접 지도에 놓습니다. ⌘K로 노드를 찾고, 승인 카드는 ⌥1·⌥2·⌥3으로 답합니다.\n- 호스팅 대화는 다시 시작해도 이어집니다: 꺼진 동안 끝난 답을 다시 읽고, 끊긴 턴은 이어서 할 수 있습니다.",
+  "notesUrl": "https://github.com/EvanHexX/agent-summit-releases/releases/tag/mac-v0.8.0",
+  "install": {
+    "url": "https://github.com/EvanHexX/agent-summit-releases/releases/download/mac-v0.8.0/AgentSummit-mac-arm64-0.8.0.zip",
+    "sha256": "41001198dc4ac386fc57d2b54b807e5f12bfaa2e00f7cedff3fc1bfdb480d984"
+  }
 }
