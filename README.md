@@ -6,6 +6,8 @@ This repository holds only Agent Summit installers and update files. The source 
 
 ## Install
 
+Releases marked **Pre-release** are betas. For a new install, most people should take the latest release without that mark. An installed app offers the newest build, beta or not, in Settings > Updates. On a Mac, a beta downloaded from this page may not open until it is notarized by Apple.
+
 ### Windows
 
 1. Open the latest `win-v…` release under [Releases](https://github.com/EvanHexX/agent-summit-releases/releases).
