@@ -6,6 +6,8 @@ Agent Summit 설치 파일과 업데이트만 올리는 저장소입니다. 소�
 
 ## 설치
 
+**Pre-release** 표시가 있는 릴리스는 베타입니다. 새로 설치할 때는 보통 그 표시가 없는 가장 최근 릴리스를 받으세요. 이미 설치한 앱은 베타든 아니든 가장 새 판을 설정 > 업데이트에서 알립니다. Mac에서 이 페이지로 받은 베타는 Apple 공증 전까지 열리지 않을 수 있습니다.
+
 ### Windows
 
 1. [Releases](https://github.com/EvanHexX/agent-summit-releases/releases)에서 가장 최근 `win-v…` 릴리스를 엽니다.
