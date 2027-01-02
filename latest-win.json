@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "platform": "win",
-  "version": "0.9.0",
-  "tag": "win-v0.9.0",
-  "date": "2027-01-01",
-  "notes": "- Devices connect in a new way in 0.9.0, with a six-box code and stronger device connection security. A device on 0.9.0 cannot pair with one on 0.8.0: update every device you use together.\r\n- If you may want to go back to 0.8.0, quit Agent Summit and copy the .agent-summit folder in your home folder before updating.\r\n- Message kinds: a correction joins the turn it corrects, a side question is answered in a read-only branch without disturbing the conversation, and the next issue waits for its own turn.\r\n- Hosted conversations: you see the answer as it is written, and what was written stays when you press Stop or the app closes. Background commands and subagents are followed to the end, and the composer offers slash commands and /compact.\r\n- Replace a conversation (node) and hand over its work, find and clean up what is left, and set exclude rules.\r\n- Deliveries: a request whose turn ended without an answer is closed with its reason instead of waiting, and an approval that ends before you answer tells you so.\r\n- Devices: device colors and names on screen, links with a node on another device from the new-link window or the map, and file previews on another device's cards.\r\n- People check cards: a Q&A section, pictures attached to an answer or question, and long answers that scroll (up to 20,000 characters).\r\n- Map and screens: smoother zoom and drag, lighter conversation lists, a refresh that repairs a broken window, and many fixes.\r\n- Known: after a Codex compaction the token counts are not shown; Agent Summit's command is not on PATH inside a hosted Claude conversation's shell.\r\n- 0.9.0은 기기를 연결하는 방식이 바뀌었습니다: 여섯 칸 코드로 연결하고, 기기 연결 보안을 강화했습니다. 0.8.0 기기와는 새로 짝을 맺을 수 없으니 함께 쓸 기기를 모두 올려 주세요.\r\n- 0.8.0으로 되돌릴 수 있게 하려면, 업데이트하기 전에 Agent Summit을 종료하고 사용자 폴더의 .agent-summit 폴더를 복사해 두세요.\r\n- 메시지 성향: 바로잡기는 고칠 그 턴에 들어가고, 곁 질문은 대화를 건드리지 않는 읽기 전용 갈래에서 답하고, 다음 이슈는 자기 턴을 기다립니다.\r\n- 호스팅 대화: 답이 쓰이는 대로 보이고, [정지]를 누르거나 앱이 꺼져도 쓰던 글이 남습니다. 뒤에서 도는 명령과 하위 에이전트를 끝까지 따라가고, 입력 칸에서 슬래시 명령과 /compact를 고릅니다.\r\n- 대화(노드) 바꾸기와 일 넘겨 맡기기, 남은 것 찾기·정리, 제외 규칙이 생겼습니다.\r\n- 전달: 답 없이 턴이 끝난 요청은 기다리지 않고 까닭과 함께 닫히고, 답하기 전에 끝난 승인 대기는 알려 줍니다.\r\n- 기기: 화면의 기기 색과 이름, 새 링크 창과 지도에서 다른 기기 노드와 잇기, 다른 기기 카드의 파일 미리보기.\r\n- 사람 확인 카드: 문답 칸, 답과 질문에 그림 붙이기, 긴 답도 스크롤(20,000자까지).\r\n- 지도와 화면: 확대·끌기가 부드러워지고, 대화 목록이 가벼워지고, 고장 난 창을 고치는 새로고침과 여러 고침.\r\n- 알려진 것: Codex 압축 뒤 토큰 수가 보이지 않음, 호스팅 Claude 대화의 셸 PATH에 summit 명령이 없음.",
-  "notesUrl": "https://github.com/EvanHexX/agent-summit-releases/releases/tag/win-v0.9.0",
-  "feed": "https://github.com/EvanHexX/agent-summit-releases/releases/download/win-v0.9.0/",
+  "version": "0.9.1",
+  "tag": "win-v0.9.1",
+  "date": "2027-01-02",
+  "notes": "- Fixes only. A hosted Claude conversation that was cut off once and is cut off again while it writes now keeps what it had written. Before, that text was replaced by \"No response requested.\".\r\n- Restart Agent Summit now asks about restarting instead of quitting.\r\n- After a cut turn is followed to its end, \"resumed\" is shown once.\r\n- 고침만 있습니다. 한 번 끊겼던 호스팅 Claude 대화가 답을 쓰는 중에 앱이 다시 꺼져도 쓰던 글이 남습니다. 전에는 그 글이 지워지고 \"No response requested.\"가 들어왔습니다.\r\n- [Agent Summit 다시 시작]의 물음과 안내가 \"종료\"가 아니라 \"다시 시작\"이라고 말합니다.\r\n- 끊긴 턴을 끝까지 이어 받은 뒤 \"이어 받음\"이 한 번만 보입니다.",
+  "notesUrl": "https://github.com/EvanHexX/agent-summit-releases/releases/tag/win-v0.9.1",
+  "feed": "https://github.com/EvanHexX/agent-summit-releases/releases/download/win-v0.9.1/",
   "install": {
-    "url": "https://github.com/EvanHexX/agent-summit-releases/releases/download/win-v0.9.0/AgentSummit-win-Setup.exe",
-    "sha256": "f23ba20f39ff747a53ba78e461c6d16db6549d000d4013fd62d3547098f5e373"
+    "url": "https://github.com/EvanHexX/agent-summit-releases/releases/download/win-v0.9.1/AgentSummit-win-Setup.exe",
+    "sha256": "60eb4ce6d2a931f8636f0523da61589503be781119f18081f3a18547a942496f"
   }
 }
